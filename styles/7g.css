@@ -1,0 +1,26 @@
+      .image{
+                height: 70px;
+                width: 70px;
+                object-fit: cover;
+                border-radius: 100px;
+                vertical-align: middle;
+            }
+
+            .box{
+                vertical-align: middle;
+                border: none;
+                font-size: 18px;
+                margin-left: 10px;
+                width: 300px;
+            }
+
+            .button{
+                background-color: rgb(28, 155, 240);
+                color: white;
+                padding:12px 20px 12px 20px;
+                border: none;
+                font-weight:bold;
+                font-size: 16px;
+                border-radius: 24px;
+                vertical-align: middle;
+            }

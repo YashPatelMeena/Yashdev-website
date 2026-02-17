@@ -1,0 +1,38 @@
+div{
+    font-family: Arial;
+}
+
+.header{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding:0px 15px ;
+    background-color: rgb(120, 82, 178);
+}
+
+.main{
+    font-weight: bold;
+    color: white;
+}
+
+.search-bar{
+  width: 500px;
+  border: none;
+  margin-top: 12px;
+  margin-bottom: 12px;
+  height: 30px;
+  border-radius: 15px;
+  padding-left: 20px;
+}
+
+.button{
+    border-width: 1px;
+    border-style: solid;
+    border-radius: 2px;
+    padding:8px 15px;
+    background-color:rgb(120, 82, 178);
+    color: white;
+    font-size: 16px;
+    border-color: white;
+}

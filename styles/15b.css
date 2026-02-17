@@ -1,0 +1,8 @@
+.box{
+    position: fixed;
+    right: 15px;
+    bottom: 15px;
+    height: 180px;
+    width:320px;
+    background-color: gray;
+}

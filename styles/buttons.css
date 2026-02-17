@@ -1,0 +1,143 @@
+    .uber-button{
+      background-color : rgb(0, 0, 0) ;
+      color: white;
+      padding-left: 19px;
+      padding-right:19px;
+      padding-top: 9px;
+      padding-bottom:9px;
+      border: none;
+      cursor:pointer;
+      transition: opacity 0.2s;
+      vertical-align: top;
+    }
+
+    .uber-button:hover{
+        opacity: 0.7;
+    }
+ 
+    .amazon-button{
+        background-color:rgb(255, 216, 20);
+        border: none;
+        padding-top:9px;
+        padding-bottom:9px;
+        padding-left: 30px;
+        padding-right:30px;
+        border-radius:19px;
+        font-size: 15px;
+        cursor:pointer;
+        margin-left:10px;
+        transition: background-color 0.20s;
+        vertical-align: top;
+    }
+
+    .amazon-button:hover{
+        background-color:rgb(227, 193, 20); ;
+    }
+
+    .github-button{
+        background-color: rgb(46, 164, 79);
+        color:rgb(255, 255, 255);
+        padding-top:9px;
+        padding-bottom:9px;
+        padding-left: 19px;
+        padding-right:19px;
+        border:none;
+        border-radius:4px;
+        font-weight: bold;
+        cursor:pointer;
+        margin-left: 10px;
+        transition:box-shadow 0.30s ;
+        vertical-align:top;
+    }
+
+    .github-button:hover{
+        box-shadow: 3px 3px 10px rgb(146, 146, 146);
+    }
+
+    .bootstrap-button{
+        background-color: rgb(121, 82, 179);
+        color:rgb(255, 255, 255);
+        border:none;
+        padding-top:9px;
+        padding-bottom:9px;
+        padding-left: 19px;
+        padding-right:19px;
+        border-radius:4px;
+        font-weight: bold;
+        font: size 16px;
+        cursor:pointer;
+        transition:background-color 0.20s;
+        vertical-align: top;
+    }
+
+    .bootstrap-button:hover{
+        background-color: rgb(85, 42, 150);
+    }
+
+    .bootstraps-button{
+        background-color: rgb(255, 255, 255);
+        color: rgb(108,117,125);
+        border-color:rgb(108,117,125);
+        border:solid;
+        padding-top:9px;
+        padding-bottom:9px;
+        padding-left: 19px;
+        padding-right:19px;
+        font-weight: bold;
+        border-radius: 4px;
+        margin-left: 8px;
+        cursor:pointer;
+        border-width:1px;
+        vertical-align: top;
+        transition:background-color 0.50s;
+        transition:color 0.50s;
+    }
+
+    .bootstraps-button:hover{
+        background-color: rgb(108,117,125);
+        color:rgb(255, 255, 255);
+    }
+
+    .linkedin-button{
+        font-size: medium;
+        background-color: rgb(10, 102, 194);
+        color: rgb(255, 255, 255);
+        padding-top:9px;
+        padding-bottom:9px;
+        padding-left: 24px;
+        padding-right:24px;
+        vertical-align: top;
+        border-radius: 18px;
+        border: none;
+        font-weight: bold;
+        margin-left: 5px;
+        cursor:pointer;
+        transition:background-color 0.25s;
+    }
+
+    .linkedin-button:hover{
+        background-color: rgb(7, 70, 134); ;
+    }
+
+    .link-button{
+        background-color: white;
+        color: rgb(10, 102, 194);
+        border-color:rgb(10, 102, 194) ;
+        border-radius: 18px;
+        border: solid;
+        border-width:1.3px;
+        padding-top:9px;
+        padding-bottom:9px;
+        padding-left: 16px;
+        padding-right:16px;
+        vertical-align: top;
+        cursor:pointer;
+        margin-left: 8px;
+        font-weight: bold;
+        transition: background-color 0.20s, border-width 0.20s;
+    }
+
+    .link-button:hover{
+        background-color: rgb(207, 227, 240);
+        border-width: 2px;
+    }

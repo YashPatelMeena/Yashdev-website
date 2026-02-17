@@ -1,0 +1,32 @@
+        .id{
+            color: grey;
+            font-family: Arial;
+            margin-bottom: 0px;
+        }
+
+        .box{
+            margin-top: 10px;
+            padding-top: 6px;
+            padding-bottom:6px ;
+            border-width: 1px;
+            border:solid;
+            border-radius: 4px;
+            width:380px;
+        }
+
+        .subtitle{
+            font-family: Arial;
+            color: grey;
+        }
+
+        .button{
+            background-color: rgb(56, 56, 207);
+            color: white;
+            border:none;
+            padding-top: 16px;
+            padding-bottom: 16px;
+            width: 400px;
+            font-size: 20px;
+            border-radius: 30px;
+            font-family: Arial;   
+        }

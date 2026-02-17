@@ -1,0 +1,43 @@
+    P{
+        text-align: center;
+        font-family: Arial;
+    }
+    .new{
+        color: rgb(236, 92, 39);
+        font-weight: bold;
+        margin-bottom: 0px;
+    }
+
+    .pro{
+        margin-top: 0px;
+        font-size: 27px;
+        font-weight: bold;
+        margin-top:5px ;
+        margin-bottom: 0px;
+    }
+
+    .for{
+        margin-top: 0px;
+        font-size:47px ;
+        font-weight: bold;
+        margin-bottom: 0px;
+    }
+    
+    .form{
+        margin-top: 0px;
+        margin-top: 15px;
+        font-size: 18px;
+        margin-bottom:20px;
+    }
+
+    .buy{
+        color: white;
+        background-color: rgb(0, 113, 255);
+        padding-left:15px ;
+        padding-right:15px ;
+        padding-top: 7px;
+        padding-bottom: 7px;
+        border-radius: 30px;
+        font-weight: bold;
+        cursor: pointer;
+    }

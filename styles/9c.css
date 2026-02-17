@@ -1,0 +1,13 @@
+ 
+            .preview{
+                width:300px;
+                padding-left: 15px;
+                padding-bottom: 20px;
+                border-color:rgb(150,150,150);
+                border-width: 1px;
+                border-style: solid;
+            }
+            .title{
+                font-family: Arial;
+            }
+    

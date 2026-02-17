@@ -1,0 +1,10 @@
+.close-button{
+    position: absolute;
+    font-family: Arial;
+    background-color: black;
+    color: white;
+    top:20px;
+    right:20px;
+    padding: 11px 15px;
+    border-radius: 30px;
+}
